@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Tags -->
+    <title>Keratek Studio | Agencia de Desarrollo Web y Presencia Digital en Costa Rica</title>
+    <meta name="description" content="Agencia de desarrollo web en Costa Rica. Creamos sitios web modernos, rápidos y enfocados en resultados que construyen tu presencia digital. Especialistas en el sector salud.">
+    <meta name="author" content="Keratek Studio">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0a0a0a">
+    <link rel="canonical" href="https://keratekstudio.com/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_CR">
+    <meta property="og:site_name" content="Keratek Studio">
+    <meta property="og:title" content="Keratek Studio | Agencia de Desarrollo Web en Costa Rica">
+    <meta property="og:description" content="Creamos sitios web modernos y rápidos que construyen tu presencia digital. Agencia de desarrollo web en Costa Rica, especialistas en el sector salud.">
+    <meta property="og:url" content="https://keratekstudio.com/">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Favicon -->
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/favicon.ico" sizes="any">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        brandLime: '#D4FF00',
+                        ink: '#0a0a0a',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hl { background: linear-gradient(transparent 58%, #D4FF00 58%); padding: 0 .08em; }
+        .sr-only { position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0; }
+        @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+        .animate-marquee { animation: marquee 28s linear infinite; }
+        .marquee-mask { -webkit-mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent); }
+    </style>
+
+    <!-- Datos estructurados -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Keratek Studio",
+        "description": "Agencia de desarrollo web en Costa Rica. Creamos sitios web y presencia digital, con especialidad en el sector salud.",
+        "url": "https://keratekstudio.com/",
+        "telephone": "+50683969584",
+        "areaServed": { "@type": "Country", "name": "Costa Rica" },
+        "address": { "@type": "PostalAddress", "addressCountry": "CR" },
+        "knowsAbout": ["Desarrollo web", "Diseño web", "Presencia digital", "SEO local", "Branding", "Sitios web sector salud"],
+        "sameAs": [
+            "https://instagram.com/keratekstudio",
+            "https://www.facebook.com/profile.php?id=61578492840793",
+            "https://tiktok.com/@keratek.studio",
+            "https://youtube.com/@keratekstudio"
+        ]
+    }
+    </script>
+</head>
+<body class="bg-white text-ink font-sans antialiased">
+
+    <!-- NAVBAR -->
+    <header class="sticky top-0 z-50 bg-white/85 backdrop-blur-xl border-b border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex items-center justify-between h-20">
+                <a href="#inicio" class="flex-shrink-0" aria-label="Keratek Studio, ir al inicio">
+                    <img src="assets/keratekstudio-black.svg" alt="Keratek Studio" class="h-9 w-auto">
+                </a>
+                <nav class="hidden md:flex space-x-9 items-center" aria-label="Navegación principal">
+                    <a href="#servicios" class="text-sm font-medium text-slate-600 hover:text-ink transition-colors">Servicios</a>
+                    <a href="#proyectos" class="text-sm font-medium text-slate-600 hover:text-ink transition-colors">Proyectos</a>
+                    <a href="#especialidad" class="text-sm font-medium text-slate-600 hover:text-ink transition-colors">Especialidad</a>
+                    <a href="#proceso" class="text-sm font-medium text-slate-600 hover:text-ink transition-colors">Proceso</a>
+                    <a href="#faq" class="text-sm font-medium text-slate-600 hover:text-ink transition-colors">FAQ</a>
+                    <a href="#contacto" class="bg-brandLime hover:brightness-95 text-ink px-5 py-2.5 rounded-full text-sm font-bold transition-all">Hablemos</a>
+                </nav>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-ink focus:outline-none" aria-label="Abrir menú de navegación" aria-controls="mobile-menu" aria-expanded="false">
+                        <i class="fa-solid fa-bars text-2xl" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-6 py-6 space-y-4">
+            <a href="#servicios" class="block text-sm font-medium text-slate-700">Servicios</a>
+            <a href="#proyectos" class="block text-sm font-medium text-slate-700">Proyectos</a>
+            <a href="#especialidad" class="block text-sm font-medium text-slate-700">Especialidad</a>
+            <a href="#proceso" class="block text-sm font-medium text-slate-700">Proceso</a>
+            <a href="#faq" class="block text-sm font-medium text-slate-700">FAQ</a>
+            <a href="#contacto" class="block text-sm font-bold text-ink">Hablemos →</a>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="inicio" class="relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 pt-14 pb-16 lg:pt-20 lg:pb-24">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <div class="space-y-7">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 bg-ink text-white rounded-full text-xs font-semibold tracking-wide">
+                        <span class="w-1.5 h-1.5 rounded-full bg-brandLime"></span> Agencia de desarrollo web · Costa Rica
+                    </div>
+                    <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-ink leading-[1.05]">
+                        Creamos la <span class="hl">presencia digital</span> que tu negocio necesita para destacar.
+                    </h1>
+                    <p class="text-slate-600 text-lg max-w-xl leading-relaxed">
+                        Somos una agencia de desarrollo web en Costa Rica. Diseñamos y programamos sitios modernos, rápidos y enfocados en resultados con especialidad en el sector salud.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#contacto" class="bg-ink hover:bg-slate-800 text-white px-7 py-4 rounded-full text-sm font-bold transition-all flex items-center gap-3">
+                            Empezar mi proyecto <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                        <a href="#proyectos" class="border border-slate-300 hover:border-ink text-ink px-7 py-4 rounded-full text-sm font-bold transition-all flex items-center gap-3">
+                            Ver proyectos
+                        </a>
+                    </div>
+                    <div class="flex items-center gap-5 pt-2">
+                        <span class="text-xs uppercase tracking-widest text-slate-400 font-bold">Síguenos</span>
+                        <div class="flex items-center gap-4 text-lg text-slate-500">
+                            <a href="https://instagram.com/keratekstudio" target="_blank" rel="noopener" class="hover:text-ink transition-colors" aria-label="Instagram de Keratek Studio"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                            <a href="https://www.facebook.com/profile.php?id=61578492840793" target="_blank" rel="noopener" class="hover:text-ink transition-colors" aria-label="Facebook de Keratek Studio"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+                            <a href="https://tiktok.com/@keratek.studio" target="_blank" rel="noopener" class="hover:text-ink transition-colors" aria-label="TikTok de Keratek Studio"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+                            <a href="https://youtube.com/@keratekstudio" target="_blank" rel="noopener" class="hover:text-ink transition-colors" aria-label="YouTube de Keratek Studio"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="absolute -top-5 -left-5 w-32 h-32 bg-brandLime rounded-3xl -z-10 hidden lg:block"></div>
+                    <img src="assets/ref1.jpg"
+                         alt="Equipo de Keratek Studio desarrollando proyectos web"
+                         class="w-full h-[420px] lg:h-[500px] object-cover rounded-3xl shadow-xl" loading="eager">
+                </div>
+            </div>
+
+            <!-- Stats agency -->
+            <div class="mt-16 grid grid-cols-2 lg:grid-cols-4 border border-slate-200 rounded-2xl overflow-hidden bg-white">
+                <div class="p-7 border-r border-b lg:border-b-0 border-slate-200">
+                    <div class="font-display text-3xl font-extrabold text-ink">&lt;2s</div>
+                    <div class="text-xs uppercase tracking-wider text-slate-500 mt-1">Tiempo de carga</div>
+                </div>
+                <div class="p-7 border-b lg:border-b-0 lg:border-r border-slate-200">
+                    <div class="font-display text-3xl font-extrabold text-ink">100%</div>
+                    <div class="text-xs uppercase tracking-wider text-slate-500 mt-1">Responsive</div>
+                </div>
+                <div class="p-7 border-r border-slate-200">
+                    <div class="font-display text-3xl font-extrabold text-ink">SEO</div>
+                    <div class="text-xs uppercase tracking-wider text-slate-500 mt-1">Local incluido</div>
+                </div>
+                <div class="p-7">
+                    <div class="font-display text-3xl font-extrabold text-ink">CR</div>
+                    <div class="text-xs uppercase tracking-wider text-slate-500 mt-1">Soporte local</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="py-5 border-y border-slate-200 bg-slate-50 overflow-hidden">
+        <div class="marquee-mask">
+            <div class="flex w-max animate-marquee gap-8 text-sm font-display font-bold uppercase tracking-widest text-slate-400 whitespace-nowrap">
+                <span class="flex items-center gap-8"><span>Diseño Web</span><span class="text-brandLime">●</span><span>Desarrollo Web</span><span class="text-brandLime">●</span><span>Presencia Digital</span><span class="text-brandLime">●</span><span>SEO Local</span><span class="text-brandLime">●</span><span>Branding</span><span class="text-brandLime">●</span><span>Soporte</span><span class="text-brandLime">●</span></span>
+                <span class="flex items-center gap-8" aria-hidden="true"><span>Diseño Web</span><span class="text-brandLime">●</span><span>Desarrollo Web</span><span class="text-brandLime">●</span><span>Presencia Digital</span><span class="text-brandLime">●</span><span>SEO Local</span><span class="text-brandLime">●</span><span>Branding</span><span class="text-brandLime">●</span><span>Soporte</span><span class="text-brandLime">●</span></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="max-w-3xl mb-14 space-y-3">
+                <span class="text-xs uppercase tracking-widest text-slate-400 font-bold">Lo que hacemos</span>
+                <h2 class="font-display text-3xl lg:text-5xl font-extrabold text-ink tracking-tight">Servicios de una agencia, resultados de verdad</h2>
+                <p class="text-slate-600 text-lg">Todo lo que tu negocio necesita para existir, destacar y vender en internet.</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="p-7 bg-white border border-slate-200 rounded-2xl space-y-3 hover:shadow-lg hover:-translate-y-1 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-brandLime/20 flex items-center justify-center text-ink text-xl"><i class="fa-solid fa-pen-ruler" aria-hidden="true"></i></div>
+                    <h3 class="font-display text-lg font-bold text-ink">Diseño Web</h3>
+                    <p class="text-slate-500 text-sm">Interfaces modernas y a la medida de tu marca, pensadas para convertir visitas en clientes.</p>
+                </div>
+                <div class="p-7 bg-white border border-slate-200 rounded-2xl space-y-3 hover:shadow-lg hover:-translate-y-1 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-brandLime/20 flex items-center justify-center text-ink text-xl"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
+                    <h3 class="font-display text-lg font-bold text-ink">Desarrollo Web</h3>
+                    <p class="text-slate-500 text-sm">Sitios rápidos, seguros y optimizados, construidos con tecnología actual y a la medida.</p>
+                </div>
+                <div class="p-7 bg-white border border-slate-200 rounded-2xl space-y-3 hover:shadow-lg hover:-translate-y-1 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-brandLime/20 flex items-center justify-center text-ink text-xl"><i class="fa-solid fa-globe" aria-hidden="true"></i></div>
+                    <h3 class="font-display text-lg font-bold text-ink">Presencia Digital</h3>
+                    <p class="text-slate-500 text-sm">Conectamos tu web con Google, redes sociales y WhatsApp para que te encuentren y te escriban.</p>
+                </div>
+                <div class="p-7 bg-white border border-slate-200 rounded-2xl space-y-3 hover:shadow-lg hover:-translate-y-1 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-brandLime/20 flex items-center justify-center text-ink text-xl"><i class="fa-solid fa-magnifying-glass-location" aria-hidden="true"></i></div>
+                    <h3 class="font-display text-lg font-bold text-ink">SEO Local</h3>
+                    <p class="text-slate-500 text-sm">Apareces cuando buscan tu servicio en tu zona de Costa Rica, no en la página 5 de Google.</p>
+                </div>
+                <div class="p-7 bg-white border border-slate-200 rounded-2xl space-y-3 hover:shadow-lg hover:-translate-y-1 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-brandLime/20 flex items-center justify-center text-ink text-xl"><i class="fa-solid fa-swatchbook" aria-hidden="true"></i></div>
+                    <h3 class="font-display text-lg font-bold text-ink">Branding Digital</h3>
+                    <p class="text-slate-500 text-sm">Identidad visual coherente y profesional que transmite confianza en cada punto de contacto.</p>
+                </div>
+                <div class="p-7 bg-white border border-slate-200 rounded-2xl space-y-3 hover:shadow-lg hover:-translate-y-1 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-brandLime/20 flex items-center justify-center text-ink text-xl"><i class="fa-solid fa-headset" aria-hidden="true"></i></div>
+                    <h3 class="font-display text-lg font-bold text-ink">Soporte y Mantenimiento</h3>
+                    <p class="text-slate-500 text-sm">Mejoras continuas, actualizaciones y respaldo para que tu sitio nunca se quede atrás.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLACK STATEMENT -->
+    <section class="bg-ink text-white">
+        <div class="max-w-7xl mx-auto px-6 py-20 lg:py-28">
+            <div class="grid lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-8 space-y-5">
+                    <span class="text-xs uppercase tracking-widest text-brandLime font-bold">Por qué importa</span>
+                    <h2 class="font-display text-3xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+                        Tu próximo cliente te está buscando en Google. <span class="text-brandLime">Asegúrate de que te encuentre.</span>
+                    </h2>
+                    <p class="text-slate-300 max-w-2xl">
+                        El 75% de las personas juzga la credibilidad de un negocio por su sitio web. Si no tienes presencia digital o la que tienes se ve desactualizada estás regalando clientes a tu competencia.
+                    </p>
+                </div>
+                <div class="lg:col-span-4 lg:text-right">
+                    <a href="#contacto" class="inline-flex items-center gap-3 bg-brandLime hover:brightness-95 text-ink px-7 py-4 rounded-full text-sm font-bold transition-all">
+                        Construyamos la tuya <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY US / WORKSPACE -->
+    <section class="py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-14 items-center">
+                <div class="relative order-2 lg:order-1">
+                    <div class="absolute -bottom-5 -right-5 w-32 h-32 bg-brandLime rounded-3xl -z-10 hidden lg:block"></div>
+                    <img src="assets/ref2.jpg"
+                         alt="Espacio de trabajo de diseño y desarrollo web en Keratek Studio"
+                         class="w-full h-[400px] object-cover rounded-3xl shadow-xl" loading="lazy">
+                </div>
+                <div class="space-y-6 order-1 lg:order-2">
+                    <span class="text-xs uppercase tracking-widest text-slate-400 font-bold">Cómo trabajamos</span>
+                    <h2 class="font-display text-3xl lg:text-4xl font-extrabold text-ink tracking-tight">No vendemos plantillas. Diseñamos estrategia.</h2>
+                    <p class="text-slate-600 leading-relaxed">
+                        Cada proyecto empieza entendiendo tu negocio, tu cliente ideal y tu objetivo. A partir de ahí diseñamos una web que no solo se ve bien: trabaja para ti, te posiciona y genera contactos reales.
+                    </p>
+                    <ul class="space-y-3 text-sm text-slate-700">
+                        <li class="flex items-center gap-3"><span class="w-6 h-6 rounded-full bg-brandLime flex items-center justify-center text-ink text-xs"><i class="fa-solid fa-check" aria-hidden="true"></i></span> Diseño 100% a la medida, sin plantillas genéricas</li>
+                        <li class="flex items-center gap-3"><span class="w-6 h-6 rounded-full bg-brandLime flex items-center justify-center text-ink text-xs"><i class="fa-solid fa-check" aria-hidden="true"></i></span> Velocidad, SEO y conversión desde el primer día</li>
+                        <li class="flex items-center gap-3"><span class="w-6 h-6 rounded-full bg-brandLime flex items-center justify-center text-ink text-xs"><i class="fa-solid fa-check" aria-hidden="true"></i></span> Trato directo y soporte en Costa Rica</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROYECTOS / PORTAFOLIO -->
+    <section id="proyectos" class="py-24 bg-slate-50 border-y border-slate-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-wrap items-end justify-between gap-4 mb-14">
+                <div class="max-w-2xl space-y-3">
+                    <span class="text-xs uppercase tracking-widest text-slate-400 font-bold">Proyectos</span>
+                    <h2 class="font-display text-3xl lg:text-5xl font-extrabold text-ink tracking-tight">Proyectos reales, en vivo</h2>
+                    <p class="text-slate-600 text-lg">Explora algunos de nuestros desarrollos. Estos sitios están publicados y funcionando.</p>
+                </div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <a href="https://demo-dentista.keratekstudio.com/" target="_blank" rel="noopener" class="group block bg-white border border-slate-200 rounded-3xl overflow-hidden hover:shadow-xl transition-all">
+                    <div class="relative overflow-hidden border-b border-slate-100">
+                        <img src="assets/portfolio-dentista.png" alt="Sitio web desarrollado para clínica dental" class="w-full aspect-[16/10] object-cover object-top group-hover:scale-[1.03] transition-transform duration-500" loading="lazy">
+                        <span class="absolute top-4 left-4 bg-brandLime text-ink text-[11px] uppercase font-bold tracking-widest px-3 py-1 rounded-full">Clínica dental</span>
+                    </div>
+                    <div class="p-7 flex items-center justify-between gap-4">
+                        <div>
+                            <h3 class="font-display text-xl font-bold text-ink">Clínica Dental Premium</h3>
+                            <p class="text-slate-500 text-sm mt-1">Diseño, desarrollo y agenda por WhatsApp.</p>
+                        </div>
+                        <span class="inline-flex items-center gap-2 text-sm font-bold text-ink whitespace-nowrap group-hover:gap-3 transition-all">Ver en vivo <i class="fa-solid fa-arrow-up-right-from-square text-xs" aria-hidden="true"></i></span>
+                    </div>
+                </a>
+                <a href="https://demo-psicologo.keratekstudio.com/" target="_blank" rel="noopener" class="group block bg-white border border-slate-200 rounded-3xl overflow-hidden hover:shadow-xl transition-all">
+                    <div class="relative overflow-hidden border-b border-slate-100">
+                        <img src="assets/portfolio-psicologo.png" alt="Sitio web desarrollado para consultorio de psicología" class="w-full aspect-[16/10] object-cover object-top group-hover:scale-[1.03] transition-transform duration-500" loading="lazy">
+                        <span class="absolute top-4 left-4 bg-brandLime text-ink text-[11px] uppercase font-bold tracking-widest px-3 py-1 rounded-full">Psicología</span>
+                    </div>
+                    <div class="p-7 flex items-center justify-between gap-4">
+                        <div>
+                            <h3 class="font-display text-xl font-bold text-ink">Consultorio Psicológico</h3>
+                            <p class="text-slate-500 text-sm mt-1">Identidad sobria, citas y modalidad virtual.</p>
+                        </div>
+                        <span class="inline-flex items-center gap-2 text-sm font-bold text-ink whitespace-nowrap group-hover:gap-3 transition-all">Ver en vivo <i class="fa-solid fa-arrow-up-right-from-square text-xs" aria-hidden="true"></i></span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ESPECIALIDAD: SALUD -->
+    <section id="especialidad" class="py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-12 gap-14 items-start">
+                <div class="lg:col-span-5 space-y-5">
+                    <span class="text-xs uppercase font-bold tracking-widest text-slate-400">Nuestra especialidad</span>
+                    <h2 class="font-display text-3xl lg:text-4xl font-extrabold text-ink tracking-tight">Conocemos el sector salud por dentro</h2>
+                    <p class="text-slate-600 leading-relaxed">
+                        Trabajamos con todo tipo de negocios, pero nos especializamos en clínicas y profesionales de la salud. Sabemos el tono, la claridad y la confianza que un paciente busca antes de agendar y lo traducimos en webs que generan citas.
+                    </p>
+                    <a href="#contacto" class="inline-flex items-center gap-2 text-sm font-bold text-ink hover:gap-3 transition-all">Cuéntanos tu proyecto <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+                <div class="lg:col-span-7">
+                    <div class="flex flex-wrap gap-2.5">
+                        <span class="bg-slate-100 border border-slate-200 px-4 py-2.5 text-sm font-medium rounded-full">Clínicas privadas</span>
+                        <span class="bg-slate-100 border border-slate-200 px-4 py-2.5 text-sm font-medium rounded-full">Odontólogos</span>
+                        <span class="bg-slate-100 border border-slate-200 px-4 py-2.5 text-sm font-medium rounded-full">Psicólogos</span>
+                        <span class="bg-slate-100 border border-slate-200 px-4 py-2.5 text-sm font-medium rounded-full">Ópticas</span>
+                        <span class="bg-slate-100 border border-slate-200 px-4 py-2.5 text-sm font-medium rounded-full">Fisioterapia</span>
+                        <span class="bg-slate-100 border border-slate-200 px-4 py-2.5 text-sm font-medium rounded-full">Nutrición</span>
+                        <span class="bg-slate-100 border border-slate-200 px-4 py-2.5 text-sm font-medium rounded-full">Dermatología</span>
+                        <span class="bg-slate-100 border border-slate-200 px-4 py-2.5 text-sm font-medium rounded-full">Pediatría</span>
+                        <span class="bg-slate-100 border border-slate-200 px-4 py-2.5 text-sm font-medium rounded-full">Ginecología</span>
+                        <span class="bg-slate-100 border border-slate-200 px-4 py-2.5 text-sm font-medium rounded-full">Medicina general</span>
+                        <span class="bg-slate-100 border border-slate-200 px-4 py-2.5 text-sm font-medium rounded-full">Laboratorios</span>
+                        <span class="bg-ink text-white px-4 py-2.5 text-sm font-medium rounded-full">¿Otro sector? También</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESO -->
+    <section id="proceso" class="py-24 bg-slate-50 border-y border-slate-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="font-display text-3xl lg:text-4xl font-extrabold text-ink text-center mb-14">Cómo trabajamos</h2>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="space-y-3">
+                    <div class="w-12 h-12 rounded-full bg-ink flex items-center justify-center font-display font-extrabold text-brandLime">1</div>
+                    <h3 class="font-display font-bold text-ink text-lg">Descubrimiento</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Entendemos tu negocio, tu cliente ideal y tus objetivos.</p>
+                </div>
+                <div class="space-y-3">
+                    <div class="w-12 h-12 rounded-full bg-ink flex items-center justify-center font-display font-extrabold text-brandLime">2</div>
+                    <h3 class="font-display font-bold text-ink text-lg">Diseño</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Creamos una propuesta visual a la medida de tu marca.</p>
+                </div>
+                <div class="space-y-3">
+                    <div class="w-12 h-12 rounded-full bg-ink flex items-center justify-center font-display font-extrabold text-brandLime">3</div>
+                    <h3 class="font-display font-bold text-ink text-lg">Desarrollo</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Programamos tu sitio veloz, seguro y optimizado para Google.</p>
+                </div>
+                <div class="space-y-3">
+                    <div class="w-12 h-12 rounded-full bg-ink flex items-center justify-center font-display font-extrabold text-brandLime">4</div>
+                    <h3 class="font-display font-bold text-ink text-lg">Lanzamiento</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Publicamos, medimos y te acompañamos con soporte continuo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REDES -->
+    <section class="py-24">
+        <div class="max-w-5xl mx-auto px-6 text-center space-y-6">
+            <span class="text-xs uppercase tracking-widest text-slate-400 font-bold">Síguenos en redes</span>
+            <h2 class="font-display text-3xl lg:text-4xl font-extrabold text-ink tracking-tight">Mira nuestro trabajo cada semana</h2>
+            <p class="text-slate-600 max-w-xl mx-auto">Proyectos, tips de presencia digital y detrás de cámaras de la agencia.</p>
+            <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
+                <a href="https://instagram.com/keratekstudio" target="_blank" rel="noopener" class="flex items-center gap-3 bg-white border border-slate-200 hover:border-ink px-6 py-3 rounded-full text-sm font-bold transition-all" aria-label="Instagram de Keratek Studio"><i class="fa-brands fa-instagram text-lg" aria-hidden="true"></i> Instagram</a>
+                <a href="https://tiktok.com/@keratek.studio" target="_blank" rel="noopener" class="flex items-center gap-3 bg-white border border-slate-200 hover:border-ink px-6 py-3 rounded-full text-sm font-bold transition-all" aria-label="TikTok de Keratek Studio"><i class="fa-brands fa-tiktok text-lg" aria-hidden="true"></i> TikTok</a>
+                <a href="https://youtube.com/@keratekstudio" target="_blank" rel="noopener" class="flex items-center gap-3 bg-white border border-slate-200 hover:border-ink px-6 py-3 rounded-full text-sm font-bold transition-all" aria-label="YouTube de Keratek Studio"><i class="fa-brands fa-youtube text-lg" aria-hidden="true"></i> YouTube</a>
+                <a href="https://www.facebook.com/profile.php?id=61578492840793" target="_blank" rel="noopener" class="flex items-center gap-3 bg-white border border-slate-200 hover:border-ink px-6 py-3 rounded-full text-sm font-bold transition-all" aria-label="Facebook de Keratek Studio"><i class="fa-brands fa-facebook text-lg" aria-hidden="true"></i> Facebook</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-24 bg-slate-50 border-y border-slate-100">
+        <div class="max-w-3xl mx-auto px-6">
+            <h2 class="font-display text-3xl lg:text-4xl font-extrabold text-ink text-center mb-12">Preguntas frecuentes</h2>
+            <div class="space-y-4">
+                <details class="group bg-white border border-slate-200 rounded-2xl overflow-hidden">
+                    <summary class="flex justify-between items-center p-6 text-base font-semibold text-ink cursor-pointer list-none">
+                        <span>¿Qué tipo de proyectos desarrollan?</span>
+                        <span class="transition group-open:rotate-45 text-slate-400"><i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+                    </summary>
+                    <div class="px-6 pb-6 text-slate-600 text-sm leading-relaxed">Landing pages, presencia digital y SEO local. Trabajamos con cualquier sector, con especialidad en salud (clínicas, consultorios y profesionales).</div>
+                </details>
+                <details class="group bg-white border border-slate-200 rounded-2xl overflow-hidden">
+                    <summary class="flex justify-between items-center p-6 text-base font-semibold text-ink cursor-pointer list-none">
+                        <span>¿Atienden en toda Costa Rica?</span>
+                        <span class="transition group-open:rotate-45 text-slate-400"><i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+                    </summary>
+                    <div class="px-6 pb-6 text-slate-600 text-sm leading-relaxed">Sí. Trabajamos de forma remota con clientes en San José, Heredia, Alajuela, Cartago, Guanacaste y todo el país.</div>
+                </details>
+                <details class="group bg-white border border-slate-200 rounded-2xl overflow-hidden">
+                    <summary class="flex justify-between items-center p-6 text-base font-semibold text-ink cursor-pointer list-none">
+                        <span>¿Cuánto tarda y cuánto cuesta un proyecto?</span>
+                        <span class="transition group-open:rotate-45 text-slate-400"><i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+                    </summary>
+                    <div class="px-6 pb-6 text-slate-600 text-sm leading-relaxed">Depende del alcance. Escríbenos por WhatsApp o el formulario y te damos un tiempo y presupuesto exactos sin compromiso.</div>
+                </details>
+                <details class="group bg-white border border-slate-200 rounded-2xl overflow-hidden">
+                    <summary class="flex justify-between items-center p-6 text-base font-semibold text-ink cursor-pointer list-none">
+                        <span>¿La web incluye agenda por WhatsApp y SEO?</span>
+                        <span class="transition group-open:rotate-45 text-slate-400"><i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+                    </summary>
+                    <div class="px-6 pb-6 text-slate-600 text-sm leading-relaxed">Sí. Integramos WhatsApp, formularios y SEO local para que te encuentren y te contacten. También sistemas de citas en proyectos a la medida.</div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="py-24">
+        <div class="max-w-3xl mx-auto px-6">
+            <div class="text-center space-y-3 mb-12">
+                <h2 class="font-display text-3xl lg:text-5xl font-extrabold text-ink tracking-tight">Empecemos tu proyecto</h2>
+                <p class="text-slate-600 max-w-md mx-auto">Cuéntanos qué necesitas y te respondemos por WhatsApp con una propuesta a tu medida.</p>
+            </div>
+            <div class="bg-white border border-slate-200 rounded-3xl p-8 sm:p-10 shadow-sm">
+                <form id="cotizacion-form" class="space-y-5" novalidate>
+                    <div class="grid sm:grid-cols-2 gap-5">
+                        <div class="space-y-2">
+                            <label for="nombre" class="text-xs font-bold text-slate-600">Nombre completo *</label>
+                            <input id="nombre" name="nombre" type="text" required autocomplete="name" class="w-full bg-white border border-slate-300 rounded-xl p-3.5 text-sm text-ink focus:outline-none focus:border-ink focus:ring-2 focus:ring-brandLime/40 transition">
+                        </div>
+                        <div class="space-y-2">
+                            <label for="negocio" class="text-xs font-bold text-slate-600">Negocio / proyecto *</label>
+                            <input id="negocio" name="negocio" type="text" required autocomplete="organization" class="w-full bg-white border border-slate-300 rounded-xl p-3.5 text-sm text-ink focus:outline-none focus:border-ink focus:ring-2 focus:ring-brandLime/40 transition">
+                        </div>
+                    </div>
+                    <div class="grid sm:grid-cols-2 gap-5">
+                        <div class="space-y-2">
+                            <label for="email" class="text-xs font-bold text-slate-600">Correo electrónico *</label>
+                            <input id="email" name="email" type="email" required autocomplete="email" class="w-full bg-white border border-slate-300 rounded-xl p-3.5 text-sm text-ink focus:outline-none focus:border-ink focus:ring-2 focus:ring-brandLime/40 transition">
+                        </div>
+                        <div class="space-y-2">
+                            <label for="telefono" class="text-xs font-bold text-slate-600">Teléfono *</label>
+                            <input id="telefono" name="telefono" type="tel" required autocomplete="tel" class="w-full bg-white border border-slate-300 rounded-xl p-3.5 text-sm text-ink focus:outline-none focus:border-ink focus:ring-2 focus:ring-brandLime/40 transition">
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <label for="servicio" class="text-xs font-bold text-slate-600">¿Qué necesitas? (opcional)</label>
+                        <input id="servicio" name="servicio" type="text" placeholder="Ej: Sitio web nuevo, rediseño, SEO local..." class="w-full bg-white border border-slate-300 rounded-xl p-3.5 text-sm text-ink placeholder:text-slate-400 focus:outline-none focus:border-ink focus:ring-2 focus:ring-brandLime/40 transition">
+                    </div>
+                    <div class="space-y-2">
+                        <label for="mensaje" class="text-xs font-bold text-slate-600">Cuéntanos sobre tu proyecto *</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" required class="w-full bg-white border border-slate-300 rounded-xl p-3.5 text-sm text-ink focus:outline-none focus:border-ink focus:ring-2 focus:ring-brandLime/40 transition resize-none"></textarea>
+                    </div>
+                    <p id="form-error" class="hidden text-red-500 text-xs" role="alert">Por favor completa los campos obligatorios (*) antes de enviar.</p>
+                    <button type="submit" class="w-full bg-ink hover:bg-slate-800 text-white font-bold py-4 rounded-full text-sm transition-all flex items-center justify-center gap-3">
+                        <i class="fa-brands fa-whatsapp text-base" aria-hidden="true"></i> Enviar por WhatsApp
+                    </button>
+                    <p class="text-center text-slate-400 text-xs">Al enviar se abrirá WhatsApp con tu mensaje listo para confirmarlo.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-ink text-slate-400 py-14 text-sm">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-10 items-start">
+                <div class="space-y-4">
+                    <img src="assets/keratekstudio-white.svg" alt="Keratek Studio" class="h-9 w-auto">
+                    <p class="max-w-xs">Agencia de desarrollo web en Costa Rica. Creamos presencia digital que hace crecer tu negocio.</p>
+                    <p><i class="fa-brands fa-whatsapp text-brandLime mr-1" aria-hidden="true"></i> +506 8396 9584</p>
+                    <p><i class="fa-solid fa-envelope text-brandLime mr-1" aria-hidden="true"></i>keratekstudio@gmail.com</p>
+                </div>
+                <div class="space-y-4">
+                    <h4 class="font-display text-white font-bold">Navegación</h4>
+                    <div class="flex flex-col gap-2">
+                        <a href="#servicios" class="hover:text-brandLime transition-colors">Servicios</a>
+                        <a href="#proyectos" class="hover:text-brandLime transition-colors">Proyectos</a>
+                        <a href="#proceso" class="hover:text-brandLime transition-colors">Proceso</a>
+                        <a href="#contacto" class="hover:text-brandLime transition-colors">Contacto</a>
+                    </div>
+                </div>
+                <div class="space-y-4">
+                    <h4 class="font-display text-white font-bold">Síguenos</h4>
+                    <div class="flex items-center gap-4 text-xl">
+                        <a href="https://instagram.com/keratekstudio" target="_blank" rel="noopener" class="hover:text-brandLime transition-colors" aria-label="Instagram de Keratek Studio"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=61578492840793" target="_blank" rel="noopener" class="hover:text-brandLime transition-colors" aria-label="Facebook de Keratek Studio"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+                        <a href="https://tiktok.com/@keratek.studio" target="_blank" rel="noopener" class="hover:text-brandLime transition-colors" aria-label="TikTok de Keratek Studio"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+                        <a href="https://youtube.com/@keratekstudio" target="_blank" rel="noopener" class="hover:text-brandLime transition-colors" aria-label="YouTube de Keratek Studio"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-white/10 mt-10 pt-6 text-xs text-center">© 2026 Keratek Studio. Todos los derechos reservados.</div>
+        </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP -->
+    <a href="https://wa.me/50683969584?text=Hola,%20me%20interesa%20desarrollar%20un%20proyecto%20web%20con%20Keratek%20Studio."
+       target="_blank" rel="noopener"
+       class="fixed bottom-6 right-6 z-50 bg-[#25d366] text-white w-14 h-14 rounded-full shadow-lg hover:scale-110 transition-transform flex items-center justify-center text-2xl"
+       aria-label="Escribir por WhatsApp">
+        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+        <span class="sr-only">WhatsApp</span>
+    </a>
+
+    <script>
+        const WHATSAPP_NUMBER = '50683969584';
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => {
+            const isHidden = menu.classList.toggle('hidden');
+            btn.setAttribute('aria-expanded', String(!isHidden));
+        });
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+                btn.setAttribute('aria-expanded', 'false');
+            });
+        });
+
+        const form = document.getElementById('cotizacion-form');
+        const formError = document.getElementById('form-error');
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            if (!form.checkValidity()) {
+                formError.classList.remove('hidden');
+                form.reportValidity();
+                return;
+            }
+            formError.classList.add('hidden');
+            const v = id => document.getElementById(id).value.trim();
+            let texto = '*Nuevo proyecto - Keratek Studio*%0A%0A';
+            texto += '*Nombre:* ' + encodeURIComponent(v('nombre')) + '%0A';
+            texto += '*Negocio/Proyecto:* ' + encodeURIComponent(v('negocio')) + '%0A';
+            texto += '*Correo:* ' + encodeURIComponent(v('email')) + '%0A';
+            texto += '*Teléfono:* ' + encodeURIComponent(v('telefono')) + '%0A';
+            if (v('servicio')) texto += '*Necesita:* ' + encodeURIComponent(v('servicio')) + '%0A';
+            texto += '*Proyecto:* ' + encodeURIComponent(v('mensaje'));
+            window.open('https://wa.me/' + WHATSAPP_NUMBER + '?text=' + texto, '_blank');
+        });
+    </script>
+</body>
+</html>
